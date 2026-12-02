@@ -1,0 +1,17 @@
+{
+ "corpus": "rs/national/acts",
+ "path": "serbia/national/acts",
+ "acts": 9749,
+ "future_branch": "buduci",
+ "publisher": "Службени гласник (Правно-информациони систем РС)",
+ "name": "Serbia",
+ "code": "RS",
+ "language": "sr",
+ "coverage": "9749 acts, 13407 dated versions from 1800-02-07 to 2026-11-01",
+ "history": "in-force",
+ "history_from": "1800-02-07",
+ "record_to": "2026-11-04",
+ "checked_on": "2026-11-04",
+ "record_note": "Publisher: Службени гласник (Правно-информациони систем РС).",
+ "in_force_trailer": "In-force"
+}
