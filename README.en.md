@@ -11,7 +11,7 @@ The law of Serbia as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Serbia's national law, which global-law reads at `serbia/national/acts/`.
 
-**What is in it now:** the Constitution and 9,748 acts from the official register, with 13,507 versions; 4,034 local acts from 20 cities and municipalities; 29,372 court decisions (18,783 of them from the Constitutional Court and 5,113 from the Supreme Court); 1,384 bills and 178 draft acts, labelled as not law; and 489 decisions and reports of other public bodies. [`PLAN.md`](PLAN.md) lists every part this repository is meant to hold and how far each one is; [`registry/ACTS.md`](registry/ACTS.md) lists every act from the register, by kind.
+**What is in it now:** the Constitution and 9,748 acts from the official register, with 13,507 versions; 4,034 local acts from 20 cities and municipalities; 33,549 court decisions (20,677 of them from the Constitutional Court and 7,396 from the Supreme Court); 1,384 bills and 178 draft acts, labelled as not law; and 489 decisions and reports of other public bodies. [`PLAN.md`](PLAN.md) lists every part this repository is meant to hold and how far each one is; [`registry/ACTS.md`](registry/ACTS.md) lists every act from the register, by kind.
 
 Each act is in `<kind>/<year>/<Gazette number>-<page>/`, from its first publication (`zakon/2005/24-3/` is the Закон о раду, the Labour Law, "Службени гласник РС" 24/2005, page 3); acts first published in an earlier Gazette carry its name (`sfrj29-1181` is "Службени лист СФРЈ" 29/1978, page 1181). `registry/data/paths.json` maps each act id to its folder.
 

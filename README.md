@@ -11,7 +11,7 @@ Pravo Srbije kao git istorija: jedna datoteka po odredbi, jedan commit po verzij
 
 Deo projekta [lexifina/global-law](https://github.com/lexifina/global-law), jedne git istorije prava svih zemalja: ovo je nacionalno pravo Srbije, koje global-law čita na putanji `serbia/national/acts/`.
 
-**Šta sadrži sada:** Ustav i 9.748 propisa iz zvaničnog registra, sa 13.507 verzija; 4.034 lokalna propisa iz 20 gradova i opština; 29.372 sudskih odluka (od toga 18.783 Ustavnog suda i 5.113 Vrhovnog suda); 1.384 predloga zakona i 178 nacrta, označenih kao tekstovi koji nisu propisi; i 489 odluka i izveštaja drugih javnih organa. [`PLAN.md`](PLAN.md) navodi sve delove koje ovaj repozitorijum treba da sadrži i dokle se stiglo sa svakim; [`registry/ACTS.md`](registry/ACTS.md) navodi sve propise iz registra, po vrsti.
+**Šta sadrži sada:** Ustav i 9.748 propisa iz zvaničnog registra, sa 13.507 verzija; 4.034 lokalna propisa iz 20 gradova i opština; 33.549 sudskih odluka (od toga 20.677 Ustavnog suda i 7.396 Vrhovnog suda); 1.384 predloga zakona i 178 nacrta, označenih kao tekstovi koji nisu propisi; i 489 odluka i izveštaja drugih javnih organa. [`PLAN.md`](PLAN.md) navodi sve delove koje ovaj repozitorijum treba da sadrži i dokle se stiglo sa svakim; [`registry/ACTS.md`](registry/ACTS.md) navodi sve propise iz registra, po vrsti.
 
 Svaki propis je u `<vrsta>/<godina>/<broj glasnika>-<strana>/`, prema prvom objavljivanju (`zakon/2005/24-3/` je Закон о раду, Zakon o radu, „Службени гласник РС” 24/2005, strana 3); propisi prvi put objavljeni u nekom ranijem glasniku nose njegov naziv (`sfrj29-1181` je „Службени лист СФРЈ” 29/1978, strana 1181). `registry/data/paths.json` povezuje id svakog propisa sa njegovim folderom.
 
