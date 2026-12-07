@@ -18,3 +18,15 @@ The register does not endorse this repository.
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the
 tools) are dedicated to the public domain under CC0 1.0 Universal:
 https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Court decisions (folder sudska-praksa/)
+---------------------------------------
+The decisions of the Vrhovni sud Srbije, the Vrhovni kasacioni sud and the Vrhovni sud are taken from the
+Supreme Court's public case-law database (https://www.vrh.sud.rs, "База судске праксе"); those of the
+Ustavni sud from the Constitutional Court's case-law database (https://www.ustavni.sud.rs, "Пракса
+Уставног суда"). Each file and commit names its source page (Source:). Serbia's Law on Copyright and
+Related Rights excludes official texts, among them court decisions, from copyright protection (a summary,
+not a quotation). The courts publish these texts already anonymised under their rules on anonymisation;
+Lexifina publishes them unchanged apart from conversion to plain text, for free, non-commercial public
+access, and leaves out decisions in protected matters (minors, family, sexual offences, health, asylum).
+The courts do not endorse this repository.
