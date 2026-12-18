@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2017-06-26 (11. convocation)
 - Службени гласник number as the Assembly lists it: 62-17 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2017-06-28 (approximate: a day between 2017-06-26 and 2017-06-28, from Члан 14. and the dates of the neighbouring Службени гласник issues; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/2017/1810-17.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/2017/1810-17.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/1810-17.pdf>
