@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2021-06-30 (12. convocation)
 - Службени гласник number as the Assembly lists it: 67/21 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2021-07-10 (Члан 48.: осмог дана од дана објављивања; Службени гласник 67/21 published 2021-07-02; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/2021/985-21.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/2021/985-21.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/2021/985-21.pdf>
