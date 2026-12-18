@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2024-11-27 (14. convocation)
 - Службени гласник number as the Assembly lists it: 94/24 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2024-12-06 (Члан 2.: осмог дана од дана објављивања; Службени гласник 94/24 published 2024-11-28; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/14_saziv/2665-24.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/14_saziv/2665-24.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/14_saziv/2665-24.pdf>
