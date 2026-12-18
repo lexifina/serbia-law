@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2025-06-16 (14. convocation)
 - Службени гласник number as the Assembly lists it: 51/25 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2025-06-25 (Члан 17.: осмог дана од дана објављивања; Службени гласник 51/25 published 2025-06-17; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/14_saziv/829-25.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/14_saziv/829-25.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/14_saziv/829-25.pdf>
