@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2022-02-04 (12. convocation)
 - Службени гласник number as the Assembly lists it: 1/22 (МУ) (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2022-02-18 (Члан 3.: осмог дана од дана објављивања; Службени гласник 1/22 (МУ) published 2022-02-10; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/2022/2502-21.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/2022/2502-21.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/2021/2502-21.pdf>
