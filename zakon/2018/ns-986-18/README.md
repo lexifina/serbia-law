@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2018-05-09 (11. convocation)
 - Службени гласник number as the Assembly lists it: 36/18 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2018-05-18 (Члан 45.: осмог дана од дана објављивања; Службени гласник 36/18 published 2018-05-10; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/2018/986-18.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/2018/986-18.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/986-18.pdf>
