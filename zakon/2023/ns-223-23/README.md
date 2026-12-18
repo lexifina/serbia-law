@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2023-02-27 (13. convocation)
 - Службени гласник number as the Assembly lists it: 17/23 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2023-03-10 (Члан 4.: осмог дана од дана објављивања; Службени гласник 17/23 published 2023-03-02; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/13_saziv/223-23.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/13_saziv/223-23.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/13_saziv/223-23.pdf>
