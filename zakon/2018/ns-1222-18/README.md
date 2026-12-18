@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2018-06-20 (11. convocation)
 - Службени гласник number as the Assembly lists it: 47/18 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2018-06-28 (Члан 47.: осмог дана од дана објављивања; Службени гласник 47/18 published 2018-06-20; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/2018/1222-18.pdf>
 - Source (DOC): <https://www.parlament.gov.rs/upload/archive/files/cir/doc/zakoni/2018/1222-18.doc>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/1222-18.pdf>
