@@ -4,7 +4,7 @@ Text as adopted by the National Assembly (parlament.gov.rs), not the Službeni g
 
 - Adopted by the National Assembly: 2026-08-31 (14. convocation)
 - Службени гласник number as the Assembly lists it: 80/26 (the Gazette text is not part of this folder)
-- In force: not stated as a calendar day in the text as adopted
+- In force: 2026-09-08 (Члан 7.: осмог дана од дана објављивања; Службени гласник 80/26 published 2026-08-31; added by a correction commit)
 - Source (PDF): <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/zakoni/14_saziv/2592-26.pdf>
 - Bill: <https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/14_saziv/2592-26.pdf>
 
