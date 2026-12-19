@@ -546,7 +546,9 @@ When a law gives no date of its own, the default rule applies: Устав чл. 
 
 ## How the history is built
 
-`tools/build/build.py` (and, for later publishes, `tools/build/append.py`) turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/build/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/build/SCHEMA.md`.
+The builder turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. Use the repository's own tools at its root: `tools/build.py` builds, `tools/check_repo.py` reads every version back from git and compares it with the corpus, `tools/on.py` shows the law as it stood on any date, and `tools/SCHEMA.md` describes the corpus format. For later publishes, `registry/tools/build/append.py` (with `registry/tools/build/layout.py`) is the copy written with this build.
+
+The registry's own copies of `build.py`, `check_repo.py`, `on.py`, `SCHEMA.md` and `REPRODUCE.template.md` (in `registry/tools/` and `registry/tools/build/`) were written without any line breaks on 2026-11-03, so they could not run or be read, and no copy of their text survives; they were removed on 2026-12-19. The blob hashes below are those of the builder files this build used.
 
 - Corpus: sha256 `87c67613962c2961d34573b686a6b05a951f163b39780bd03f5da670394dd252` (760049080 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `6a75a05e2f381deb50fb7cb6ad297cc3fe964a71`, `check.py` `d36188b60926167ff377bd58f0b03f30cc9a1a52`, `on.py` `55bf92027127e36254521d114abde53cfefbb67d`.
